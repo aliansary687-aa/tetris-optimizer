@@ -82,12 +82,10 @@ func removeTetromino(board [][]byte, tetro Tetromino, startRow int, startCol int
 
 }
 func placeAllTetrominoes(board [][]byte, tetros []Tetromino, index int) bool {
-	// recursive based on choose , Explore and unchoose
-	// base case
 	if index == len(tetros) {
 		return true
 	}
-	// recursive case
+
 	for r := 0; r < len(board); r++ {
 		for c := 0; c < len(board); c++ {
 			if canPlace(board, tetros[index], r, c) {
