@@ -4,6 +4,10 @@ Reads a file of tetrominoes and packs them into the smallest square board it can
 
 This was the 01Coding tetris-optimizer project: parse the pieces, reject anything malformed, and solve the packing problem with a backtracking search.
 
+![Terminal demo: solving the 12-piece sample](docs/demo.gif)
+
+Solves the included 12-piece sample and prints the board. [Watch the MP4](docs/demo.mp4).
+
 ## What it does
 
 - Reads a text file describing tetrominoes, four rows of four characters each, pieces separated by a blank line. `#` is a filled cell, `.` is empty.
